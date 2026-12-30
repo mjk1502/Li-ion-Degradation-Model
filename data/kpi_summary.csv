@@ -1,0 +1,4 @@
+cell,temp_C,initial_Ah,final_Ah,total_cycles,total_fade_pct,fade_pct_per_100cyc,eol_80_cycle
+B0005,24,1.856,1.325,168,28.62,20.83,101.0
+B0029,43,1.845,1.612,40,12.61,27.62,
+B0053,4,1.154,1.01,55,12.46,12.26,
